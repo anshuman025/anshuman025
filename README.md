@@ -1,102 +1,108 @@
+\<!-- HEADER -->
 
-<div align="center">
+\<div align="center">
 
-# ANSHUMAN SHARMA
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=190&color=0:49372B,50:80664E,100\:B69A76&text=ANSHUMAN%20SHARMA&fontColor=F5EBDD&fontSize=43&fontAlignY=40&desc=GOVERNANCE%20%E2%80%A2%20RISK%20%E2%80%A2%20COMPLIANCE&descColor=E8D8C2&descSize=15&descAlignY=62](https://capsule-render.vercel.app/api?type=waving\&height=190\&color=0:49372B,50:80664E,100\:B69A76\&text=ANSHUMAN%20SHARMA\&fontColor=F5EBDD\&fontSize=43\&fontAlignY=40\&desc=GOVERNANCE%20%E2%80%A2%20RISK%20%E2%80%A2%20COMPLIANCE\&descColor=E8D8C2\&descSize=15\&descAlignY=62)" />
 
-### GRC ANALYST  |  CYBER RISK  |  INFORMATION SECURITY
+### GRC ANALYST | CYBER RISK | INFORMATION SECURITY
 
-*Understanding risk. Strengthening security. Supporting compliance.*
+*Understanding risk. Strengthening security. Enabling trust.*
 
-<br/>
+\<br/>
 
-<a href="https://github.com/anshuman025">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
+\<a href="[https://github.com/anshuman025](https://github.com/anshuman025)">
+\<img src="[https://img.shields.io/badge/GitHub-49372B?style=flat-square&logo=github&logoColor=F5EBDD](https://img.shields.io/badge/GitHub-49372B?style=flat-square\&logo=github\&logoColor=F5EBDD)"/>
+\</a>
 
-</div>
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-80664E?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-80664E?style=flat-square\&logo=linkedin\&logoColor=white)"/>
+\</a>
 
----
-
-## About Me
-
-Computer Science graduate with an interest in **Governance, Risk & Compliance (GRC), Cybersecurity, and Information Security**.
-
-Currently developing practical knowledge of how organisations identify cyber risks, implement security controls, assess compliance requirements, and maintain effective information security governance.
-
-My focus is on bridging technical understanding with security governance through practical assessments, documentation, and hands-on projects.
+\</div>
 
 ---
 
-## Areas of Focus
+## ABOUT ME
 
-| Domain | Areas |
-|---|---|
-| Governance & Compliance | GRC Fundamentals, ISO/IEC 27001:2022 |
-| Cyber Risk Management | Risk Identification, Risk Assessment, Risk Treatment |
-| Information Security | Security Controls, Access Management, Asset Management |
-| Audit & Assurance | Gap Assessment, Control Testing, Audit Evidence |
-| Security Frameworks | ISO 27001, NIST CSF, CIS Controls |
-| Technical Security | Web Application Security, Network Security |
+I'm a Computer Science graduate developing my career in **Governance, Risk & Compliance (GRC), Cybersecurity, and Information Security**.
 
----
+My interest lies in understanding how organisations identify, assess and manage cybersecurity risks while maintaining effective governance, implementing security controls and meeting compliance requirements.
 
-## Current Learning
+I focus on connecting technical security concepts with business risks, regulatory expectations and practical security governance.
 
-- ISO/IEC 27001:2022 – ISMS Requirements and Annex A Controls
-- Cybersecurity Risk Assessment and Risk Treatment
-- Security Policies, Standards and Procedures
-- Risk Registers and Statement of Applicability (SoA)
-- Internal Auditing and Compliance Assessments
-- NIST Cybersecurity Framework
-- CIS Critical Security Controls
+Currently building practical knowledge through structured GRC training, framework studies, security assessments and documentation.
 
 ---
 
-## Projects
+## AREAS OF FOCUS
 
-### GRC & Cybersecurity
-
-**Nextcloud – Security & GRC Assessment**
-
-*Planned practical assessment of an open-source collaboration platform.*
-
-- Asset identification and classification
-- Threat and vulnerability identification
-- Cybersecurity risk assessment
-- ISO 27001 control mapping
-- Security gap analysis
-- Risk treatment recommendations
-
-### Software Development
-
-**SportSynth – Real-Time Sports Application**
-
-Full-stack application delivering real-time cricket match information.
-
-**Technologies:** React, TypeScript, Node.js, Express.js, PostgreSQL, WebSockets.
-
-[View Repository](https://github.com/anshuman025/SportSynth)
-
-**SiteSynth – AI Website Builder**
-
-Full-stack application focused on AI-assisted website creation.
-
-[View Repository](https://github.com/anshuman025/SiteSynth)
+| Domain              | Focus Areas                                                  |
+| :------------------ | :----------------------------------------------------------- |
+| Governance          | Information Security Governance, ISMS, Policies & Procedures |
+| Cyber Risk          | Risk Identification, Assessment, Evaluation & Treatment      |
+| Compliance          | ISO/IEC 27001:2022, Regulatory Requirements                  |
+| Security Controls   | Access Control, Asset Management, Incident Management        |
+| Audit & Assurance   | Internal Audits, Gap Assessments, Control Testing            |
+| Risk Documentation  | Risk Registers, Risk Treatment Plans, SoA                    |
+| Security Frameworks | NIST CSF, NIST SP 800-53, CIS Controls                       |
 
 ---
 
-## Technical Background
+## FRAMEWORKS & STANDARDS
 
-**Languages**
+\<div align="center">
+
+
+
+
+\
+
+
+\</div>
+
+---
+
+## CURRENT LEARNING & PRACTICAL DEVELOPMENT
+
+- Understanding ISO/IEC 27001:2022 requirements and Annex A controls.
+- Studying all four control themes: Organisational, People, Physical and Technological.
+- Developing cybersecurity risk assessment and risk treatment documentation.
+- Understanding policies, standards, procedures and guidelines.
+- Learning Statement of Applicability (SoA) development.
+- Exploring NIST Cybersecurity Framework and CIS Controls.
+- Developing knowledge of internal audits, compliance assessments and audit evidence.
+
+---
+
+## GRC PORTFOLIO
+
+**Practical Security & GRC Assessments**
+
+My portfolio focus is on applying GRC concepts to real-world applications and documenting the results.
+
+Areas of practical work include:
+
+- Asset identification and classification.
+- Threat and vulnerability identification.
+- Cybersecurity risk assessment and risk registers.
+- ISO 27001 control mapping.
+- Security gap assessments.
+- Risk treatment recommendations.
+- Security policies and audit documentation.
+
+*Practical assessment projects and supporting repositories will be added as they are completed.*
+
+---
+
+## TECHNICAL BACKGROUND
+
+**Programming & Scripting**
 
 Java · Python · C++ · JavaScript · TypeScript · SQL
 
 **Development**
 
-React.js · Node.js · Express.js · HTML · CSS · Tailwind CSS
+React.js · Node.js · Express.js · HTML · CSS
 
 **Databases**
 
@@ -106,38 +112,57 @@ PostgreSQL · MongoDB · MySQL
 
 Git · GitHub · Postman · VS Code
 
-**GRC & Security**
-
-ISO/IEC 27001:2022 · Risk Management · Security Controls · Audit Documentation
+*Technical background supporting application security understanding and cybersecurity assessments.*
 
 ---
 
-## GitHub Statistics
+## SELECTED DEVELOPMENT PROJECTS
 
-<div align="center">
+\<details> \<summary>\<b>SportSynth — Real-Time Sports Application\</b>\</summary>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anshuman025&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"/>
+Full-stack application delivering real-time cricket match information.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshuman025&layout=compact&hide_border=true&theme=transparent"/>
+**Technologies:** React, TypeScript, Node.js, Express.js, PostgreSQL, WebSockets.
 
-<br/>
+[View Repository](https://github.com/anshuman025/SportSynth)
 
-<img width="90%" src="https://streak-stats.demolab.com?user=anshuman025&theme=transparent&hide_border=true"/>
+\</details>
 
-</div>
+\<details>
+\<summary>\<b>SiteSynth — AI Website Builder\</b>\</summary>
+
+Full-stack project focused on AI-assisted website creation.
+
+[View Repository](https://github.com/anshuman025/SiteSynth)
+
+\</details>
 
 ---
 
-## Connect
+## GITHUB ACTIVITY
 
-Interested in cybersecurity, GRC, risk management, and information security initiatives.
+\<div align="center">
 
-<div align="center">
+\<img width="95%" src="[https://github-readme-stats.vercel.app/api?username=anshuman025&show_icons=true&hide_border=true&bg_color=00000000&title_color=92765A&text_color=80664E&icon_color=A58A68](https://github-readme-stats.vercel.app/api?username=anshuman025\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=92765A\&text_color=80664E\&icon_color=A58A68)"/>
 
-[GitHub](https://github.com/anshuman025) · [LinkedIn](https://www.linkedin.com/)
+\<img width="95%" src="[https://streak-stats.demolab.com?user=anshuman025&hide_border=true&background=00000000&ring=92765A&fire=B69A76&currStreakLabel=80664E&sideLabels=80664E&dates=A58A68&currStreakNum=49372B&sideNums=49372B](https://streak-stats.demolab.com?user=anshuman025\&hide_border=true\&background=00000000\&ring=92765A\&fire=B69A76\&currStreakLabel=80664E\&sideLabels=80664E\&dates=A58A68\&currStreakNum=49372B\&sideNums=49372B)"/>
 
-<br/>
+\</div>
 
-*Building knowledge through practical implementation.*
+---
 
-</div>
+## CONNECT
+
+Interested in cybersecurity, GRC, cyber risk management, information security and opportunities to contribute to security and compliance initiatives.
+
+\<div align="center">
+
+\<a href="[https://github.com/anshuman025](https://github.com/anshuman025)">GITHUB\</a>   ·   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">LINKEDIN\</a>
+
+\<br/>\<br/>
+
+*Building knowledge. Applying controls. Understanding risk.*
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=90&color=0:49372B,50:80664E,100\:B69A76&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=90\&color=0:49372B,50:80664E,100\:B69A76\&section=footer)"/>
+
+\</div>
