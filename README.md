@@ -3,17 +3,15 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:49372B,50:80664E,100:B69A76&text=ANSHUMAN%20SHARMA&fontColor=F5EBDD&fontSize=43&fontAlignY=40&desc=GOVERNANCE%20%7C%20RISK%20%7C%20COMPLIANCE&descColor=E8D8C2&descSize=15&descAlignY=62" />
 
-### GRC | CYBER RISK | INFORMATION SECURITY
+### GRC ANALYST | CYBER RISK | INFORMATION SECURITY
 
 *Understanding risk. Strengthening security. Enabling trust.*
 
-<br/>
-
 <a href="https://github.com/anshuman025">
-<img src="https://img.shields.io/badge/GitHub-49372B?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-49372B?style=flat-square&logo=github&logoColor=white"/>
 </a>
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-80664E?style=flat-square&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-80664E?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
@@ -22,27 +20,27 @@
 
 ## ABOUT ME
 
-Computer Science graduate with a strong interest in **Governance, Risk & Compliance (GRC), Cybersecurity and Information Security**.
+Computer Science graduate focused on building a career in **Governance, Risk & Compliance (GRC), Cyber Risk Management and Information Security**.
 
-Focused on understanding how organisations identify, assess and manage cybersecurity risks, implement security controls, maintain compliance and establish effective information security governance.
+Interested in understanding how organisations identify cybersecurity risks, evaluate security controls, manage compliance requirements and establish effective information security governance.
 
-My learning approach combines technical knowledge with practical GRC concepts, security assessments, risk documentation and internationally recognised frameworks.
+My approach combines technical knowledge with practical GRC work, including risk assessments, security documentation, control mapping and risk treatment planning.
 
-Currently developing practical knowledge in **ISO/IEC 27001:2022, Cyber Risk Management, Security Controls and Audit & Compliance**.
+Currently strengthening my understanding of information security frameworks and their practical application in organisational environments.
 
 ---
 
-## AREAS OF INTEREST
+## CORE AREAS
 
-| Domain | Focus Areas |
+| Domain | Focus |
 |:--|:--|
-| Governance | Information Security Governance, ISMS, Policies & Procedures |
-| Cyber Risk | Risk Identification, Risk Assessment, Risk Treatment |
-| Compliance | ISO/IEC 27001:2022, Compliance Requirements |
-| Security Controls | Access Management, Asset Management, Incident Management |
+| Governance | ISMS, Security Governance, Policies & Procedures |
+| Cyber Risk | Risk Identification, Analysis, Evaluation & Treatment |
+| Compliance | ISO/IEC 27001:2022, Regulatory Requirements |
+| Security Controls | Access Management, Asset Security, Incident Management |
 | Audit & Assurance | Gap Assessment, Control Testing, Audit Evidence |
-| Risk Documentation | Risk Register, Risk Treatment Plan, Statement of Applicability |
-| Security Frameworks | NIST CSF, NIST SP 800-53, CIS Controls |
+| Risk Documentation | Risk Register, Risk Treatment Plan, SoA |
+| Frameworks | ISO 27001, NIST CSF, NIST SP 800-53, CIS Controls |
 
 ---
 
@@ -50,45 +48,63 @@ Currently developing practical knowledge in **ISO/IEC 27001:2022, Cyber Risk Man
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/ISO%2FIEC-27001%3A2022-49372B?style=flat-square" />
-<img src="https://img.shields.io/badge/NIST-Cybersecurity_Framework-80664E?style=flat-square" />
-<img src="https://img.shields.io/badge/CIS-Critical_Security_Controls-A58A68?style=flat-square" />
-<img src="https://img.shields.io/badge/GRC-Governance_Risk_Compliance-6D5745?style=flat-square" />
+<img src="https://img.shields.io/badge/ISO%2FIEC_27001-2022-49372B?style=flat-square"/>
+<img src="https://img.shields.io/badge/NIST-Cybersecurity_Framework-80664E?style=flat-square"/>
+<img src="https://img.shields.io/badge/NIST-SP_800--53-80664E?style=flat-square"/>
+<img src="https://img.shields.io/badge/CIS-Critical_Security_Controls-A58A68?style=flat-square"/>
 
 </div>
 
 ---
 
-## CURRENT LEARNING
+## FEATURED GRC PROJECT
 
-- ISO/IEC 27001:2022 – ISMS requirements and Annex A controls.
-- Cybersecurity risk identification, assessment and treatment.
-- Security policies, standards, procedures and guidelines.
-- Statement of Applicability (SoA).
-- Security control implementation and evaluation.
-- Internal audits and compliance assessments.
-- NIST Cybersecurity Framework and CIS Controls.
+### LibreDesk — Master GRC Assessment Register
+
+**A practical Governance, Risk & Compliance assessment and documentation project.**
+
+Developed a structured GRC assessment workbook for documenting information assets, identifying threats and vulnerabilities, evaluating risks and planning risk treatment activities.
+
+**Key deliverables:**
+
+- Project Overview, Source Register and Assumptions & Limitations.
+- Asset Inventory — 14 documented assets.
+- Threat & Vulnerability Register — 15 findings.
+- Risk Register — 15 documented risks.
+- Risk Treatment Plan — 17 treatment actions.
+- Risk identification, prioritisation and ISO 27001-oriented control mapping.
+- Assessment quality review and documentation checks.
+
+**Assessment QA results:**
+
+| QA Metric | Result |
+|:--|:--|
+| Risks covered by treatment actions | 15/15 |
+| Unique treatment actions | 17 |
+| Duplicate action IDs | 0 |
+| Invalid asset references | 0 |
+| Critical corrections required | 0 |
+
+**Assessment observations:**
+
+- One medium and three low findings were recorded in the reviewed QA summary.
+- Treatment actions were documented as Not Started.
+- Residual risk requires verification after implementation using supporting evidence.
+
+**Repository:**  
+[View LibreDesk GRC Assessment Register](https://github.com/anshuman025/LibreDesk-GRC-Assessment)
 
 ---
 
-## GRC & CYBERSECURITY PORTFOLIO
+## CURRENT LEARNING
 
-**Practical Security Assessment & GRC Documentation**
-
-Focused on applying GRC concepts to real-world applications and developing practical documentation.
-
-Areas of practical exploration:
-
-- Asset identification and classification.
-- Threat and vulnerability identification.
-- Cybersecurity risk assessment.
-- Risk register development.
-- ISO 27001 control mapping.
-- Security gap assessment.
-- Risk treatment recommendations.
-- Audit evidence and remediation tracking.
-
-*Practical assessment projects will be documented and published as they are completed.*
+- ISO/IEC 27001:2022 requirements and Annex A controls.
+- Information security risk assessment and treatment.
+- Statement of Applicability (SoA).
+- Security policies, standards and procedures.
+- NIST Cybersecurity Framework and NIST SP 800-53.
+- CIS Critical Security Controls.
+- Internal audits, compliance assessments and evidence management.
 
 ---
 
@@ -102,16 +118,14 @@ Areas of practical exploration:
 
 **Tools:** Git · GitHub · Postman · VS Code
 
-*Technical background supporting application security understanding and cybersecurity assessments.*
-
 ---
 
-## SELECTED PROJECTS
+## SELECTED DEVELOPMENT PROJECTS
 
 <details>
 <summary><b>SportSynth — Real-Time Sports Application</b></summary>
 
-Full-stack application delivering real-time cricket match information.
+Full-stack real-time cricket application.
 
 **Technologies:** React, TypeScript, Node.js, Express.js, PostgreSQL, WebSockets.
 
@@ -122,21 +136,11 @@ Full-stack application delivering real-time cricket match information.
 <details>
 <summary><b>SiteSynth — AI Website Builder</b></summary>
 
-Full-stack project focused on AI-assisted website creation.
+Full-stack application focused on AI-assisted website creation.
 
 [View Repository](https://github.com/anshuman025/SiteSynth)
 
 </details>
-
----
-
-## GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=anshuman025&show_icons=true&hide_border=true&bg_color=00000000&title_color=92765A&text_color=80664E&icon_color=A58A68" />
-
-</div>
 
 ---
 
@@ -154,6 +158,6 @@ Interested in GRC, Cyber Risk Management, Information Security, Security Governa
 
 *Building knowledge. Applying controls. Understanding risk.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:49372B,50:80664E,100:B69A76&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:49372B,50:80664E,100:B69A76&section=footer"/>
 
 </div>
