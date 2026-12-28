@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:49372B,50:80664E,100:B69A76&text=ANSHUMAN%20SHARMA&fontColor=F5EBDD&fontSize=43&fontAlignY=40&desc=GOVERNANCE%20%7C%20RISK%20%7C%20COMPLIANCE&descColor=E8D8C2&descSize=15&descAlignY=62" />
 
-### GRC ANALYST | CYBER RISK | INFORMATION SECURITY
+### GRC | CYBER RISK | INFORMATION SECURITY
 
 *Understanding risk. Strengthening security. Enabling trust.*
 
@@ -24,9 +24,9 @@ Computer Science graduate focused on building a career in **Governance, Risk & C
 
 Interested in understanding how organisations identify cybersecurity risks, evaluate security controls, manage compliance requirements and establish effective information security governance.
 
-My approach combines technical knowledge with practical GRC work, including risk assessments, security documentation, control mapping and risk treatment planning.
+My approach combines technical knowledge with practical GRC work, including risk assessments, security documentation, control mapping, gap assessments and risk treatment planning.
 
-Currently strengthening my understanding of information security frameworks and their practical application in organisational environments.
+Currently developing practical knowledge of information security frameworks and their application through independent portfolio projects and structured learning.
 
 ---
 
@@ -39,7 +39,7 @@ Currently strengthening my understanding of information security frameworks and 
 | Compliance | ISO/IEC 27001:2022, Regulatory Requirements |
 | Security Controls | Access Management, Asset Security, Incident Management |
 | Audit & Assurance | Gap Assessment, Control Testing, Audit Evidence |
-| Risk Documentation | Risk Register, Risk Treatment Plan, SoA |
+| Risk Documentation | Risk Registers, Risk Treatment Plans, SoA |
 | Frameworks | ISO 27001, NIST CSF, NIST SP 800-53, CIS Controls |
 
 ---
@@ -57,54 +57,101 @@ Currently strengthening my understanding of information security frameworks and 
 
 ---
 
-## FEATURED GRC PROJECT
+## FEATURED GRC PROJECTS
 
-### LibreDesk — Master GRC Assessment Register
+### 01. LibreDesk — Enterprise GRC Assessment
 
-**A practical Governance, Risk & Compliance assessment and documentation project.**
+**Master GRC Assessment Register | ISO/IEC 27001:2022**
 
-Developed a structured GRC assessment workbook for documenting information assets, identifying threats and vulnerabilities, evaluating risks and planning risk treatment activities.
+An independent GRC assessment and documentation project focused on governance, information security risks, control applicability and remediation planning.
 
 **Key deliverables:**
 
-- Project Overview, Source Register and Assumptions & Limitations.
-- Asset Inventory — 14 documented assets.
-- Threat & Vulnerability Register — 15 findings.
-- Risk Register — 15 documented risks.
-- Risk Treatment Plan — 17 treatment actions.
-- Risk identification, prioritisation and ISO 27001-oriented control mapping.
-- Assessment quality review and documentation checks.
+- Master GRC Assessment Register.
+- Project Charter, Scope and Assessment Methodology.
+- Information Security Risk Register.
+- Risk Treatment Plan.
+- ISO/IEC 27001:2022 Clauses 4–10 assessment.
+- Annex A control applicability and mapping.
+- Statement of Applicability (SoA) synchronization.
+- Executive GRC Assessment Report.
+- Findings and Remediation Summary.
+- Evidence and assessment documentation.
 
-**Assessment QA results:**
+**Assessment overview:**
 
-| QA Metric | Result |
+| Assessment Metric | Result |
 |:--|:--|
-| Risks covered by treatment actions | 15/15 |
-| Unique treatment actions | 17 |
-| Duplicate action IDs | 0 |
-| Invalid asset references | 0 |
-| Critical corrections required | 0 |
+| Assessment worksheets | 12 |
+| ISO 27001 Annex A controls reviewed | 93 |
+| Documented risks | 15 |
+| Risk treatment actions | 17 |
+| Assessment findings | 14 |
+| High findings | 8 |
+| Medium findings | 6 |
 
-**Assessment observations:**
-
-- One medium and three low findings were recorded in the reviewed QA summary.
-- Treatment actions were documented as Not Started.
-- Residual risk requires verification after implementation using supporting evidence.
+**Important:** Risk treatments remain pending implementation, and control effectiveness and residual risks have not been independently validated.
 
 **Repository:**  
-[View LibreDesk GRC Assessment Register](https://github.com/anshuman025/LibreDesk-GRC-Assessment)
+[View LibreDesk — Master GRC Assessment](https://github.com/anshuman025/LibreDesk-GRC-Assessment)
+
+---
+
+### 02. Nextcloud — GRC & Information Security Risk Assessment
+
+**Cybersecurity Risk Assessment | ISO/IEC 27001:2022**
+
+An independent, scenario-based GRC assessment of a hypothetical self-hosted Nextcloud deployment used for organisational file storage and collaboration.
+
+The project focuses on identifying information security risks, defining a consistent risk assessment methodology and recommending appropriate risk treatment actions.
+
+**Key deliverables:**
+
+- Project Scope and Assessment Approach.
+- Information Asset Inventory.
+- Threat and Vulnerability Register.
+- Qualitative 5×5 Risk Assessment Methodology.
+- Risk Register and Treatment Plan.
+- ISO/IEC 27001:2022 control mapping.
+- Evidence Management Documentation.
+- Findings and Remediation Recommendations.
+- Final GRC Assessment Report.
+
+**Assessment methodology:**
+
+Risk Score = Likelihood × Impact
+
+- Likelihood: Rare to Almost Certain (1–5).
+- Impact: Insignificant to Severe (1–5).
+- Risk classification: Low, Moderate, High and Critical.
+
+**Assessment overview:**
+
+| Assessment Metric | Result |
+|:--|:--|
+| Preliminary risks | 6 |
+| High risks | 6 |
+| Proposed treatment actions | 6 |
+| Risk assessment methodology | Qualitative 5×5 |
+| Primary framework | ISO/IEC 27001:2022 |
+
+**Important:** This is a hypothetical deployment assessment. Control validation and treatment implementation remain pending. It is not a production security audit or ISO certification.
+
+**Repository:**  
+[View Nextcloud GRC & Security Assessment](https://github.com/anshuman025/nextcloud-grc-security-assessment)
 
 ---
 
 ## CURRENT LEARNING
 
 - ISO/IEC 27001:2022 requirements and Annex A controls.
-- Information security risk assessment and treatment.
+- Cybersecurity Risk Identification, Assessment and Treatment.
 - Statement of Applicability (SoA).
-- Security policies, standards and procedures.
-- NIST Cybersecurity Framework and NIST SP 800-53.
+- Security Policies, Standards and Procedures.
+- NIST Cybersecurity Framework.
+- NIST SP 800-53 Security and Privacy Controls.
 - CIS Critical Security Controls.
-- Internal audits, compliance assessments and evidence management.
+- Internal Audits, Compliance Assessments and Evidence Management.
 
 ---
 
@@ -125,7 +172,7 @@ Developed a structured GRC assessment workbook for documenting information asset
 <details>
 <summary><b>SportSynth — Real-Time Sports Application</b></summary>
 
-Full-stack real-time cricket application.
+Full-stack application delivering real-time cricket match information.
 
 **Technologies:** React, TypeScript, Node.js, Express.js, PostgreSQL, WebSockets.
 
